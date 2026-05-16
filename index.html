@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haroon | Software Engineer & Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+            <div class="logo">HAROON<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><button id="theme-toggle" class="btn-theme">🌓</button></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content reveal">
+                <h1>Hi, I'm <span class="highlight">Haroon</span></h1>
+                <p class="subtitle">Software Engineering Student & Web Developer</p>
+                <div class="hero-btns">
+                    <a href="#about" class="btn btn-primary">About Me</a>
+                    <a href="#contact" class="btn btn-secondary">Hire Me</a>
+                    <a href="register.html" class="btn btn-secondary">Register</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-grid reveal">
+                    <div class="about-text">
+                        <h3>Passionate Learner & Developer</h3>
+                        <p>I am currently a dedicated student of <strong>Software Engineering</strong> at <strong>Punjab Tianjin University</strong>, currently in my <strong>4th Semester</strong>. My academic journey has provided me with a strong foundation in engineering principles and problem-solving.</p>
+                        <p>Driven by a love for technology, I am actively honing my <strong>Web Development</strong> skills, mastering both frontend and backend technologies. I am also gaining valuable professional experience through my <strong>internship at Devsphere</strong>, where I work on real-world projects and collaborate with industry experts.</p>
+                        <p>My goal is to bridge the gap between complex engineering concepts and intuitive, high-performance web applications.</p>
+                    </div>
+                    <div class="about-info-cards">
+                        <div class="glass-card info-card">
+                            <h4>4th</h4>
+                            <p>Semester</p>
+                        </div>
+                        <div class="glass-card info-card">
+                            <h4>Devsphere</h4>
+                            <p>Internship</p>
+                        </div>
+                        <div class="glass-card info-card">
+                            <h4>PTUT</h4>
+                            <p>University</p>
+                        </div>
+                        <div class="glass-card info-card">
+                            <h4>5+</h4>
+                            <p>Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">My Skills</h2>
+                
+                <!-- Filter Buttons -->
+                <div class="filter-btns reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                    <button class="filter-btn" data-filter="tools">Tools</button>
+                </div>
+
+                <div class="skills-grid reveal">
+                    <div class="glass-card skill-card" data-category="frontend">
+                        <div class="skill-icon">🎨</div>
+                        <h3>Frontend</h3>
+                        <p>HTML5, CSS3, JS, React</p>
+                    </div>
+                    <div class="glass-card skill-card" data-category="backend">
+                        <div class="skill-icon">⚙️</div>
+                        <h3>Backend</h3>
+                        <p>Node.js, Express, MongoDB, SQL</p>
+                    </div>
+                    <div class="glass-card skill-card" data-category="design">
+                        <div class="skill-icon">📱</div>
+                        <h3>UI/UX</h3>
+                        <p>Figma, Responsive Design</p>
+                    </div>
+                    <div class="glass-card skill-card" data-category="tools">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, Postman, NPM</p>
+                    </div>
+                    <div class="glass-card skill-card" data-category="frontend">
+                        <div class="skill-icon">⚡</div>
+                        <h3>Performance</h3>
+                        <p>Optimization, Core Web Vitals</p>
+                    </div>
+                    <div class="glass-card skill-card" data-category="backend">
+                        <div class="skill-icon">🔒</div>
+                        <h3>Security</h3>
+                        <p>JWT, Auth, Data Encryption</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Dynamic) -->
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">My Projects</h2>
+                <div class="projects-grid reveal" id="projectsContainer">
+                    <!-- Loaded via API -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">Contact Me</h2>
+                <div class="contact-wrapper reveal">
+                    <div class="contact-info">
+                        <h3>Let's Talk</h3>
+                        <p>Have a project in mind or want to collaborate? Reach out to me anytime!</p>
+                        <br>
+                        <p>📍 Lahore, Pakistan (PTUT Student)</p>
+                        <p>🏢 Intern at Devsphere</p>
+                        <p>📧 haroonmughal3539@gmail.com</p>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name">
+                            <span class="error-msg">Name must be at least 3 characters.</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email">
+                            <span class="error-msg">Please enter a valid email address.</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+                            <span class="error-msg">Message cannot be empty.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Haroon | SE Student at Punjab Tianjin University</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

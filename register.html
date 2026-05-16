@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haroon | Professional Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">HAROON<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html#hero">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="register.html" class="active-page">Register</a></li>
+                <li><button id="theme-toggle" class="btn-theme">🌓</button></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-padding hero-section">
+            <div class="container hero-content reveal">
+                <h1>Professional Registration Portal</h1>
+                <p class="subtitle">Complete the secure registration form to join the portfolio network and enable backend database tracking.</p>
+                <div class="hero-btns">
+                    <a href="index.html" class="btn btn-secondary">Back to Portfolio</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container form-page reveal">
+                <div class="form-page-grid">
+                    <div class="form-panel glass-card reveal">
+                        <h2>Sign Up / Contact</h2>
+                        <p>Use this professional registration form to submit your details. The form includes client validation, API integration, and dynamic database-backed storage.</p>
+
+                        <form id="registerForm" novalidate>
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" placeholder="Enter your full name">
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" placeholder="name@example.com">
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="password">Password *</label>
+                                <input type="password" id="password" placeholder="Choose a strong password">
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="confirmPassword">Confirm Password *</label>
+                                <input type="password" id="confirmPassword" placeholder="Repeat your password">
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="Optional phone number">
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="role">Role</label>
+                                <select id="role">
+                                    <option value="Developer">Developer</option>
+                                    <option value="Designer">Designer</option>
+                                    <option value="Product Owner">Product Owner</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Tell us about your project *</label>
+                                <textarea id="message" rows="5" placeholder="Describe your project or goals"></textarea>
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="terms">
+                                <label for="terms">I agree to share my data for portfolio registration.</label>
+                                <span class="error-msg"></span>
+                            </div>
+
+                            <div class="form-controls">
+                                <button type="submit" class="btn btn-primary" id="submitButton">Register Account</button>
+                                <button type="button" class="btn btn-secondary" id="cancelEdit">Cancel Edit</button>
+                            </div>
+
+                            <div id="formStatus" class="form-status" aria-live="polite"></div>
+                        </form>
+                    </div>
+
+                    <div class="data-panel">
+                        <div class="glass-card reveal">
+                            <h3>Registered Users</h3>
+                            <div class="table-wrapper">
+                                <table class="user-table" id="userList">
+                                    <thead>
+                                        <tr>
+                                            <th>Name</th>
+                                            <th>Email</th>
+                                            <th>Role</th>
+                                            <th>Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td colspan="4">Loading users...</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="glass-card reveal public-samples">
+                            <h3>Dummy API Sample</h3>
+                            <p>Public sample users are fetched from a dummy API for demonstration of external integration.</p>
+                            <div id="apiSamples" class="card-grid"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Haroon | SE Student at Punjab Tianjin University</p>
+        </div>
+    </footer>
+
+    <script src="form.js"></script>
+</body>
+</html>

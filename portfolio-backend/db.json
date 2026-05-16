@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Haroon",
+      "email": "haroon@gmail.com",
+      "password": "Pass1234",
+      "phone": "12345678901",
+      "role": "Product Owner",
+      "message": "i want to to build the website for my product form you.",
+      "createdAt": "2026-05-16T08:50:34.762Z"
+    }
+  ]
+}
